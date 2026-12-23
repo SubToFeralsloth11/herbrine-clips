@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Forty Torches: Herobrine clips</title>
+<meta name="description" content="36 clips of the Herobrine mod for Minecraft. Every clip is a torch. Watching one puts it out.">
+<meta name="theme-color" content="#0b0a09">
+<meta property="og:title" content="Forty Torches: Herobrine clips">
+<meta property="og:description" content="36 clips. Every clip is a torch. Watching one puts it out.">
+<meta property="og:image" content="https://subtoferalsloth11.github.io/herbrine-clips/clips/the-window.jpg">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'><path fill='%23000' d='M0 0h8v8H0z'/><path fill='%23fff' d='M1 3h2v1H1zM5 3h2v1H5z'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Jersey+15&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1>I keep a torch count now.</h1>
+    <p id="count" aria-live="polite"></p>
+  </header>
+
+  <section class="stage" aria-label="Player">
+    <div class="frame" id="frame">
+      <video id="video" playsinline preload="metadata"></video>
+      <button class="big" id="big" aria-label="Play"><svg viewBox="0 0 8 8" aria-hidden="true"><path d="M2 1h1v1h1v1h1v1h1v1H5v1H4v1H3v1H2z" transform="translate(0 -.5)"/></svg></button>
+      <p class="tag" id="tag" hidden>Slowed down</p>
+      <div class="next" id="next" hidden><p>Next: <b id="nextTitle"></b></p><button id="stay">Stay here</button></div>
+    </div>
+    <div class="bar">
+      <div class="about">
+        <h2 id="title"></h2>
+        <p id="line"></p>
+      </div>
+      <div class="buttons">
+        <button id="look" class="main">Enhance</button>
+        <button id="prev">Back</button>
+        <button id="skip">Next</button>
+        <button id="full">Fullscreen</button>
+      </div>
+    </div>
+  </section>
+
+  <div id="acts"></div>
+
+  <footer>
+    <p>Sound on, lights off. There are sudden scares, loud moments and quick flashes.</p>
+    <p>Filmed inside Minecraft 26.4 with the Herobrine mod running. The player is a script, and each scare was set off on cue so you wouldn’t have to sit through the quiet in between. The sound is the game’s own, mixed afterwards. If a clip goes silent, that’s him: the mod cuts the world’s noise just before he shows up. The two journal clips have the cave hum laid under them. No effects were added to the picture.</p>
+    <p>Keys: space to play, arrows to change clip, E to enhance, F for fullscreen. Not an official Minecraft product.</p>
+    <button id="relight">Light them all again</button>
+  </footer>
+</main>
+
+<div id="end" hidden role="dialog" aria-label="All torches are out">
+  <div class="eyes" aria-hidden="true"><i></i><i></i></div>
+  <p>GO UP.</p>
+  <button id="up">Go up</button>
+</div>
+<script src="clips.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
